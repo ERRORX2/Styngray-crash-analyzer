@@ -20,9 +20,9 @@ A desktop tool for analyzing `.dmp` minidump files from games built on the **Aut
 ---
 
 <!-- LATEST_RELEASE_START -->
-### Latest Release: v2.2.1 (2026-11-17)
+### Latest Release: v2.3.0 (2026-12-15)
 
-- Download: [release_v2.2.1.zip](https://github.com/ERRORX2/Styngray-crash-analyzer/releases/download/v2.2.1/release_v2.2.1.zip)
+- Download: [release_v2.3.0.zip](https://github.com/ERRORX2/Styngray-crash-analyzer/releases/download/v2.3.0/release_v2.3.0.zip)
 - All releases: [releases](https://github.com/ERRORX2/Styngray-crash-analyzer/releases)
 
 ### Cryptographic Integrity
@@ -32,10 +32,10 @@ A desktop tool for analyzing `.dmp` minidump files from games built on the **Aut
 
 | File | SHA-256 |
 |---|---|
-| `StingrayAnalyzer.exe` | `A45CDA9BC476A95AA106A4502D0DF8EB9C2565B5FEC986B6B7DAD6CD18A02BCB` |
+| `StingrayAnalyzer.exe` | `D45C5E2C7259E72CB41A855D861D0639DC18B65F06948A984403618ACD5775F1` |
 | `crash_patterns.json` | `DEE73F953E5A70631E2F69007E80C3C2E878359F11EE3AF0CA2D02E7BBF4D7E9` |
-| `manifest.json` | `A747B2FE964059557B293183C2900E9E46E32257253C5299FC7F559B246CF060` |
-| `release_v2.2.1.zip` | `BDED58972CE53752AE3C32BC4C0250F55E0EAF7CA2902C5E79780E46581A5524` |
+| `manifest.json` | `D6D07ED2C0471DAA19BB6E5AB8604713743EA75012FD323C57BAACDA23B5238D` |
+| `release_v2.3.0.zip` | `9F48B131BE5F2116D5EB326E5EA2F34946EF1045F7DC2933532BF65DEFE0C0CE` |
 
 </details>
 <!-- LATEST_RELEASE_END -->
